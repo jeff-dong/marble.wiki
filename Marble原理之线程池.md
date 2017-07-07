@@ -11,7 +11,7 @@
 4. newSingleThreadExecutor 创建一个单线程化的线程池，它只会用唯一的工作线程来执行任务，保证所有任务按照指定顺序(FIFO, LIFO, 优先级)执行；
 
 线程池new线程的流程：
-![Paste_Image.png](http://upload-images.jianshu.io/upload_images/4678905-666cb2fd65393956.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![Paste_Image.png](https://github.com/jeff-dong/marble/blob/master/document/resource/4678905-666cb2fd65393956)
 
 ##Marble线程池
 
@@ -28,7 +28,7 @@
         );
 ```
 
-###线程池自配置支持
+### 线程池自配置支持
 为了方便用户进行线程池自配置，Marble提供配置文件的方式支持用户自定义线程池配置，配置方式为：在项目根目录下建立文件marble-config.properties 。文件中进行参数赋值，如下：
 ``` xml
 #线程池最大线程数
@@ -183,7 +183,7 @@ public class MarbleConfigParser {
     }
 }
 ````
-####线程池使用示例
+#### 线程池使用示例
 以如下线程池配置为例：
 tpool_max_size=5
 tpool_core_size=5
@@ -197,4 +197,4 @@ tpool_reject_policy=1
 * 手动进行了“线程中断”调用;
 * 第11次又成功执行;
 
-![Paste_Image.png](http://upload-images.jianshu.io/upload_images/4678905-b9143c5aeb827d80.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![Paste_Image.png](https://github.com/jeff-dong/marble/blob/master/document/resource/4678905-b9143c5aeb827d80)
